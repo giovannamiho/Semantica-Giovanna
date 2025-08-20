@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+}
+
+header {
+  background-color: hsl(340, 85%, 47%);
+  height: 50px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 12px;
+}
+
+nav a {
+  color: azure;
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: rosybrown;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+}
+
+.divPai {
+  display: flex;
+  justify-content: space-between;
+}
+
+.divFilho1 {
+  background-color: palevioletred;
+  height: 400px;
+  width: 33.33%;
+  background-image: url(3.jfif);
+  background-size: cover;
+}
+.divFilho2 {
+  background-color: palevioletred;
+  height: 400px;
+  width: 33.33%;
+  background-image: url(eeeesssss.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.divFilho3 {
+  background-color: palevioletred;
+  height: 400px;
+  width: 33.33%;
+  background-image: url(lllllllllllll.jpg);
+  background-size: contain;
+  
+}
+.divPai2 {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .divFilho4 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(3.jfif);
+    background-size: cover;
+  }
+  .divFilho5 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(eeeesssss.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .divFilho6 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(lllllllllllll.jpg);
+    background-size: contain;
+    
+  }
+  .divPai3 {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .divFilho7 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(3.jfif);
+    background-size: cover;
+  }
+  .divFilho8 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(eeeesssss.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .divFilho9 {
+    background-color: palevioletred;
+    height: 400px;
+    width: 33.33%;
+    background-image: url(lllllllllllll.jpg);
+    background-size: contain;
+    
+  }
+    footer{
+        height: 100px;
+        background-color: rgb(224, 51, 80);
+    }
+  
+  
